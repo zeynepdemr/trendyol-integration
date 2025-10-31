@@ -1,0 +1,31 @@
+[
+    {
+      "id": 101,
+      "name": "Kadın Spor Ayakkabı",
+      "price": 499.90,
+      "category": "Ayakkabı",
+      "in_stock": true
+    },
+    {
+      "id": 102,
+      "name": "Erkek T-shirt",
+      "price": 149.90,
+      "category": "Giyim",
+      "in_stock": true
+    },
+    {
+      "id": 103,
+      "name": "Laptop Çantası",
+      "price": 299.90,
+      "category": "Çanta",
+      "in_stock": false
+    },
+    {
+      "id": 104,
+      "name": "Kadın Ceket",
+      "price": 799.90,
+      "category": "Giyim",
+      "in_stock": true
+    }
+  ]
+  
